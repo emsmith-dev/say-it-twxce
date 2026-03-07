@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <!-- Spray paint texture filters -->
+    <filter id="spray1">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" />
+      <feColorMatrix type="saturate" values="0.3"/>
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 0 1 1"/>
+      </feComponentTransfer>
+    </filter>
+    
+    <filter id="spray2">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="2"/>
+      <feColorMatrix type="saturate" values="0.4"/>
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 1 0 1"/>
+      </feComponentTransfer>
+    </filter>
+    
+    <filter id="drip">
+      <feTurbulence baseFrequency="0.05" numOctaves="2" seed="3"/>
+      <feDisplacementMap in="SourceGraphic" scale="3"/>
+    </filter>
+    
+    <!-- Gradient fills for spray paint effect - VIBRANT -->
+    <linearGradient id="pink-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff0080;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff66b3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0080;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="purple-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#c084fc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9333ea;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cyan-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d9ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4dffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00b8d4;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="red-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff3333;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff6666;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0000;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="yellow-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffcc00;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffff33;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffaa00;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="green-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#33ffaa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00cc66;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="orange-spray" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff8800;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffaa44;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6600;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Dark background -->
+  <rect width="800" height="800" fill="#0a0a0a"/>
+  
+  <!-- Graffiti text repeated in different styles and colors -->
+  
+  <!-- Row 1 -->
+  <text x="50" y="80" font-family="'Impact', 'Arial Black', sans-serif" font-size="42" font-weight="900" 
+        fill="url(#pink-spray)" transform="rotate(-5 50 80)" filter="url(#spray1)" 
+        stroke="#ff0080" stroke-width="2" opacity="0.95">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="480" y="95" font-family="'Impact', 'Arial Black', sans-serif" font-size="38" font-weight="900" 
+        fill="url(#cyan-spray)" transform="rotate(3 480 95)" filter="url(#spray2)"
+        stroke="#00d9ff" stroke-width="2" opacity="0.9">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 2 -->
+  <text x="280" y="180" font-family="'Impact', 'Arial Black', sans-serif" font-size="45" font-weight="900" 
+        fill="url(#purple-spray)" transform="rotate(2 280 180)" filter="url(#spray1)"
+        stroke="#a855f7" stroke-width="2.5" opacity="0.98">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="20" y="195" font-family="'Impact', 'Arial Black', sans-serif" font-size="36" font-weight="900" 
+        fill="url(#yellow-spray)" transform="rotate(-3 20 195)" filter="url(#spray2)"
+        stroke="#ffcc00" stroke-width="2" opacity="0.88">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 3 -->
+  <text x="520" y="235" font-family="'Impact', 'Arial Black', sans-serif" font-size="40" font-weight="900" 
+        fill="url(#red-spray)" transform="rotate(-4 520 235)" filter="url(#spray1)"
+        stroke="#ff3333" stroke-width="2" opacity="0.94">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="120" y="295" font-family="'Impact', 'Arial Black', sans-serif" font-size="44" font-weight="900" 
+        fill="url(#green-spray)" transform="rotate(4 120 295)" filter="url(#spray2)"
+        stroke="#00ff88" stroke-width="2.5" opacity="0.92">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 4 -->
+  <text x="400" y="350" font-family="'Impact', 'Arial Black', sans-serif" font-size="39" font-weight="900" 
+        fill="url(#orange-spray)" transform="rotate(-2 400 350)" filter="url(#spray1)"
+        stroke="#ff8800" stroke-width="2" opacity="0.96">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="80" y="405" font-family="'Impact', 'Arial Black', sans-serif" font-size="41" font-weight="900" 
+        fill="url(#pink-spray)" transform="rotate(5 80 405)" filter="url(#spray2)"
+        stroke="#ff0080" stroke-width="2" opacity="0.9">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 5 -->
+  <text x="550" y="445" font-family="'Impact', 'Arial Black', sans-serif" font-size="37" font-weight="900" 
+        fill="url(#purple-spray)" transform="rotate(-3 550 445)" filter="url(#spray1)"
+        stroke="#a855f7" stroke-width="2" opacity="0.94">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="200" y="515" font-family="'Impact', 'Arial Black', sans-serif" font-size="43" font-weight="900" 
+        fill="url(#cyan-spray)" transform="rotate(3 200 515)" filter="url(#spray2)"
+        stroke="#00d9ff" stroke-width="2.5" opacity="0.98">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 6 -->
+  <text x="450" y="565" font-family="'Impact', 'Arial Black', sans-serif" font-size="40" font-weight="900" 
+        fill="url(#red-spray)" transform="rotate(-4 450 565)" filter="url(#spray1)"
+        stroke="#ff3333" stroke-width="2" opacity="0.92">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="35" y="595" font-family="'Impact', 'Arial Black', sans-serif" font-size="38" font-weight="900" 
+        fill="url(#yellow-spray)" transform="rotate(2 35 595)" filter="url(#spray2)"
+        stroke="#ffcc00" stroke-width="2" opacity="0.9">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 7 -->
+  <text x="320" y="665" font-family="'Impact', 'Arial Black', sans-serif" font-size="42" font-weight="900" 
+        fill="url(#green-spray)" transform="rotate(-5 320 665)" filter="url(#spray1)"
+        stroke="#00ff88" stroke-width="2.5" opacity="0.97">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="580" y="690" font-family="'Impact', 'Arial Black', sans-serif" font-size="36" font-weight="900" 
+        fill="url(#orange-spray)" transform="rotate(4 580 690)" filter="url(#spray2)"
+        stroke="#ff8800" stroke-width="2" opacity="0.88">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Row 8 -->
+  <text x="150" y="755" font-family="'Impact', 'Arial Black', sans-serif" font-size="41" font-weight="900" 
+        fill="url(#pink-spray)" transform="rotate(-2 150 755)" filter="url(#spray1)"
+        stroke="#ff0080" stroke-width="2" opacity="0.94">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="480" y="785" font-family="'Impact', 'Arial Black', sans-serif" font-size="39" font-weight="900" 
+        fill="url(#purple-spray)" transform="rotate(3 480 785)" filter="url(#spray2)"
+        stroke="#a855f7" stroke-width="2" opacity="0.92">
+    SAY IT TWXCE
+  </text>
+  
+  <!-- Some overlapping smaller tags for depth -->
+  <text x="600" y="130" font-family="'Impact', 'Arial Black', sans-serif" font-size="28" font-weight="900" 
+        fill="url(#cyan-spray)" transform="rotate(-8 600 130)" stroke="#00d9ff" stroke-width="1.5" opacity="0.85">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="350" y="480" font-family="'Impact', 'Arial Black', sans-serif" font-size="32" font-weight="900" 
+        fill="url(#red-spray)" transform="rotate(7 350 480)" stroke="#ff3333" stroke-width="1.5" opacity="0.88">
+    SAY IT TWXCE
+  </text>
+  
+  <text x="50" y="430" font-family="'Impact', 'Arial Black', sans-serif" font-size="30" font-weight="900" 
+        fill="url(#yellow-spray)" transform="rotate(-6 50 430)" stroke="#ffcc00" stroke-width="1.5" opacity="0.85">
+    SAY IT TWXCE
+  </text>
+</svg>
